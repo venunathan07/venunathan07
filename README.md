@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Venu+%F0%9F%91%8B;Full+Stack+%7C+ML+%7C+Real-Time+Systems;I+Learn+by+Shipping+%F0%9F%9A%80;Open+to+SDE+I+%7C+Full+Stack+%7C+ML+Roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Venunathan+%F0%9F%91%8B;Full+Stack+%7C+ML+%7C+Real-Time+Systems;I+Learn+by+Shipping+%F0%9F%9A%80;Open+to+SDE+I+%7C+Full+Stack+%7C+ML+Roles)](https://git.io/typing-svg)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=venunathan07&color=70a5fd&style=flat-square&label=Profile+Views)](https://github.com/venunathan07)
 [![GitHub followers](https://img.shields.io/github/followers/venunathan07?style=flat-square&color=bf91f3&logo=github&logoColor=white)](https://github.com/venunathan07)
