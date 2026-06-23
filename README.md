@@ -174,7 +174,6 @@ class Venunathan:
 | ⚡ | **Performance Optimization** | **30% page load reduction** at Tech Octanet internship |
 | 🔗 | **Real-Time Systems** | Built 4-tier message delivery pipeline with **zero message loss** |
 | 🧠 | **Computer Vision** | Real-time ASL recognition with **<100ms** end-to-end latency |
-| 🏫 | **Conference Presenter** | Presented Wildlife Emergency Assistant at academic conference |
 
 </div>
 
