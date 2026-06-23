@@ -153,7 +153,8 @@ class Venunathan:
 
 | Project | Stack | Highlights |
 |---|---|---|
-| [**⚡ ZapTalk**](https://github.com/venunathan07) — Real-Time Hybrid Chat | `Python` `FastAPI` `WebSockets` `WebRTC` `PostgreSQL` `JWT` | 4-tier delivery pipeline (WebRTC P2P → WebSocket → REST → Background Sync); zero message loss; JWT + bcrypt auth built from scratch |
+| [**⚡ ZapTalk**](https://github.com/venunathan07/realtime-hybrid-chat-system) — Real-Time Hybrid Chat | `Python` `FastAPI` `WebSockets` `WebRTC` `PostgreSQL` `JWT` `Docker` | 4-tier delivery pipeline (WebRTC P2P → WebSocket → REST → Background Sync); RBAC + rate limiting (20 msg/min sliding window); zero message loss; deployed on Render |
+| [**🛡️ TruthLens**](https://github.com/venunathan07/TruthLens) — AI Misinformation Detector | `Chrome Extension` `Manifest V3` `FastAPI` `Groq LLM` `MutationObserver` `Docker` | Passively detects misinformation on Instagram, Twitter/X, Facebook & WhatsApp Web; blurs flagged content with confidence scores & "Why flagged?" overlay; 0.90 threshold + DuckDuckGo search grounding; weekly exposure dashboard; deployed on Render |
 | [**🦁 Wildlife Emergency Assistant**](https://github.com/venunathan07) — Offline-First AI Platform | `Node.js` `PostgreSQL` `GPT-4o Vision` `REST APIs` | **100% offline-capable**; automated species classification across **500+ records**; reduced manual effort by **60%** |
 | [**🤟 Sign Language to Text Converter**](https://github.com/venunathan07) — Real-Time CV | `Python` `TensorFlow` `Keras` `OpenCV` `MediaPipe` | CNN on MediaPipe landmarks; all **26 ASL characters**; **<100ms** end-to-end gesture-to-text latency |
 
@@ -168,6 +169,7 @@ class Venunathan:
 | | Achievement | Details |
 |---|---|---|
 | 💻 | **LeetCode** | 150+ problems solved across Easy, Medium & Hard |
+| 🛡️ | **AI Safety** | Built browser-native misinformation detector running passively across **4 major social platforms** |
 | 🤖 | **AI Integration** | Automated **500+ wildlife records** with GPT-4o Vision API |
 | ⚡ | **Performance Optimization** | **30% page load reduction** at Tech Octanet internship |
 | 🔗 | **Real-Time Systems** | Built 4-tier message delivery pipeline with **zero message loss** |
